@@ -1,1 +1,1 @@
-FROM ghcr.io/octo-sts/app@sha256:cb91dd3e7adbf15f9cacb8dd0f718fbc39eef038604869f53e011062747314f1
+FROM ghcr.io/octo-sts/app@sha256:e44cd6a59b232afff833f824b89c5d7b5d8b5208317d1f28c7c324bc7ba1c7b1
